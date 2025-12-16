@@ -1,0 +1,30 @@
+[project]
+name = "ecc-elgamal"
+version = "1.0.0"
+description = "Реализация алгоритма Эль-Гамаля на эллиптических кривых"
+authors = [
+    {name = "Cryptography Student"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
